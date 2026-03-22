@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王家栋 - 个人学术主页</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+        
+        /* Header */
+        header { background: white; padding: 40px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .profile { display: flex; gap: 30px; align-items: flex-start; }
+        .avatar { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; border: 3px solid #667eea; }
+        .info h1 { font-size: 28px; margin-bottom: 8px; }
+        .info .title { color: #666; font-size: 16px; margin-bottom: 12px; }
+        .info .contact { font-size: 14px; color: #888; }
+        .info .contact span { margin-right: 20px; }
+        .info .contact a { color: #667eea; text-decoration: none; }
+        
+        /* Section */
+        section { background: white; padding: 30px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        section h2 { font-size: 20px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #667eea; display: inline-block; }
+        
+        /* Education */
+        .edu-item { margin-bottom: 15px; }
+        .edu-item .school { font-weight: 600; font-size: 16px; }
+        .edu-item .major { color: #666; }
+        
+        /* Stats */
+        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-bottom: 20px; }
+        .stat-item { background: #f8f9ff; padding: 15px; border-radius: 8px; text-align: center; }
+        .stat-item .value { font-size: 24px; font-weight: bold; color: #667eea; }
+        .stat-item .label { font-size: 12px; color: #888; }
+        
+        /* Publications */
+        .pub-item { margin-bottom: 20px; padding: 15px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #667eea; }
+        .pub-item .title { font-weight: 600; margin-bottom: 5px; }
+        .pub-item .venue { color: #666; font-size: 14px; }
+        .pub-item .role { color: #667eea; font-size: 13px; margin-top: 5px; }
+        .pub-item .desc { font-size: 13px; color: #888; margin-top: 8px; }
+        
+        /* Projects */
+        .project-item { margin-bottom: 15px; padding: 15px; background: #f8f9fa; border-radius: 8px; }
+        .project-item .name { font-weight: 600; }
+        .project-item .role { color: #667eea; font-size: 13px; }
+        .project-item .desc { font-size: 13px; color: #666; margin-top: 5px; }
+        
+        /* Awards */
+        .awards-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        .award-item { padding: 10px 15px; background: #f8f9fa; border-radius: 6px; font-size: 14px; }
+        
+        /* Skills */
+        .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+        .skill-tag { padding: 6px 14px; background: #f0f0f0; border-radius: 20px; font-size: 13px; }
+        
+        /* Footer */
+        footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
+        
+        @media (max-width: 600px) {
+            .profile { flex-direction: column; align-items: center; text-align: center; }
+            .stats { grid-template-columns: repeat(2, 1fr); }
+            .awards-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="profile">
+                <img src="蓝底2.jpg" alt="王家栋" class="avatar">
+                <div class="info">
+                    <h1>王家栋</h1>
+                    <p class="title">江苏科技大学 金融工程专业 · 本科生</p>
+                    <div class="contact">
+                        <span>📧 jdwang2004@163.com</span>
+                        <span>📱 18921220707</span>
+                    </div>
+                    <div class="contact" style="margin-top: 8px;">
+                        <span>📍 浙江绍兴</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Education -->
+        <section>
+            <h2>📚 教育背景</h2>
+            <div class="edu-item">
+                <div class="school">江苏科技大学 · 金融工程</div>
+                <div class="major">本科 · 2022.9 - 2026.6（预计）</div>
+                <div style="margin-top: 10px; color: #666;">
+                    GPA: 4.17 (1/69) · 综测排名: 1/69
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications -->
+        <section>
+            <h2>📄 学术论文</h2>
+            <div class="pub-item">
+                <div class="title">The Governance Spillover of Digital Infrastructure: Evidence from the Establishment of Data Trading Platforms in China</div>
+                <div class="venue">IREF (Major Revision) · ABS 2</div>
+                <div class="role">一作 · 身份：第一作者</div>
+                <div class="desc">运用DID、Probit模型探究数据要素平台的治理效应，结论证明数据要素交易平台可以有效抑制企业财务舞弊</div>
+            </div>
+            <div class="pub-item">
+                <div class="title">The Market-Oriented Allocation of Data Elements and Corporate Financialization: Evidence from China</div>
+                <div class="venue">IRFA (Minor Revision) · 中科院二区TOP · ABS 3</div>
+                <div class="role">三作</div>
+                <div class="desc">运用DID模型探究数据要素市场化对企业金融化的影响</div>
+            </div>
+            <div class="pub-item">
+                <div class="title">Data Element Marketization and the Shift in Green Innovation</div>
+                <div class="venue">CPCI会议 · 一作</div>
+                <div class="desc">分析数据要素市场化对企业绿色创新结构的影响，DEM可以有效促进企业绿色创新从象征性创新向实质性创新转化</div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section>
+            <h2>🔬 研究项目</h2>
+            <div class="project-item">
+                <div class="name">适应性治理视阈下数字赋能企业财务诚信建设的机制与路径研究</div>
+                <div class="role">国家级大创 · 第一负责人</div>
+                <div class="desc">负责团队统筹协调与任务安排，进行文献阅读、实验方案设计、数据分析及撰写申请书；发表论文3篇</div>
+            </div>
+            <div class="project-item">
+                <div class="name">人工智能赋能江苏省统一战线工作的实践路径与质效提升研究</div>
+                <div class="role">江苏省统战理论政策研究课题（全校唯一）· 第一学生参与人</div>
+                <div class="desc">负责国内外相关理论发展部分及撰写修改申请书，后续完成企业调研、数据分析、结项报告撰写工作</div>
+            </div>
+        </section>
+
+        <!-- Awards -->
+        <section>
+            <h2>🏆 荣誉奖励</h2>
+            <div class="awards-grid">
+                <div class="award-item">🏅 中国国际大学生创新大赛国家金奖 (2/3)</div>
+                <div class="award-item">🏅 挑战杯国二等奖 (4/10)</div>
+                <div class="award-item">🏅 商业精英挑战赛国一等奖 (1/5)</div>
+                <div class="award-item">🏅 校三好学生（连续两年）</div>
+                <div class="award-item">🏅 人民奖学金（一等）</div>
+                <div class="award-item">🏅 校优秀青年志愿者</div>
+            </div>
+            <p style="margin-top: 15px; color: #888; font-size: 13px;">共获国家级奖项7项，省级奖项6项</p>
+        </section>
+
+        <!-- Skills -->
+        <section>
+            <h2>🛠️ 专业技能</h2>
+            <div class="skills">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Stata</span>
+                <span class="skill-tag">DID模型</span>
+                <span class="skill-tag">计量经济学</span>
+                <span class="skill-tag">ACCA (RQF Level 4)</span>
+                <span class="skill-tag">CET-6</span>
+                <span class="skill-tag">计算机二级</span>
+            </div>
+        </section>
+
+        <!-- Research Interests -->
+        <section>
+            <h2>🎯 研究兴趣</h2>
+            <ul style="color: #666; padding-left: 20px;">
+                <li>数据要素市场化的经济效应</li>
+                <li>数字经济与公司治理</li>
+                <li>企业创新与绿色发展</li>
+                <li>实证金融研究</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>最后更新：2025年3月</p>
+            <p>© 2025 王家栋. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
